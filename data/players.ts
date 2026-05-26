@@ -1,0 +1,36 @@
+import type { Player } from '@/types'
+
+export const players: Player[] = [
+  { id: 'messi', name: 'Lionel Messi', position: 'FW', number: 10, age: 38, club: 'Inter Miami', nationality: 'Argentina', teamId: 'arg', imageUrl: '', role: 'starter', goals: 5, appearances: 3, assists: 2 },
+  { id: 'alvarez', name: 'Julián Álvarez', position: 'FW', number: 9, age: 26, club: 'Atlético Madrid', nationality: 'Argentina', teamId: 'arg', imageUrl: '', role: 'starter', goals: 3, appearances: 3, assists: 1 },
+  { id: 'valverde', name: 'Federico Valverde', position: 'MF', number: 15, age: 27, club: 'Real Madrid', nationality: 'Uruguay', teamId: 'uru', imageUrl: '', role: 'starter', goals: 2, appearances: 3, assists: 1 },
+  { id: 'sanchez', name: 'Alexis Sánchez', position: 'FW', number: 7, age: 37, club: 'Udinese', nationality: 'Chile', teamId: 'chi', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'rondon', name: 'Salomón Rondón', position: 'FW', number: 23, age: 36, club: 'Pachuca', nationality: 'Venezuela', teamId: 'ven', imageUrl: '', role: 'starter', goals: 0, appearances: 2, assists: 0 },
+  { id: 'vinicius', name: 'Vinícius Jr', position: 'FW', number: 7, age: 25, club: 'Real Madrid', nationality: 'Brazil', teamId: 'bra', imageUrl: '', role: 'starter', goals: 2, appearances: 2, assists: 1 },
+  { id: 'rodrygo', name: 'Rodrygo', position: 'FW', number: 11, age: 25, club: 'Real Madrid', nationality: 'Brazil', teamId: 'bra', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'yamal', name: 'Lamine Yamal', position: 'FW', number: 19, age: 18, club: 'Barcelona', nationality: 'Spain', teamId: 'esp', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'morata', name: 'Álvaro Morata', position: 'FW', number: 7, age: 33, club: 'AC Milan', nationality: 'Spain', teamId: 'esp', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'gakpo', name: 'Cody Gakpo', position: 'FW', number: 11, age: 26, club: 'Liverpool', nationality: 'Netherlands', teamId: 'ned', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'mbappe', name: 'Kylian Mbappé', position: 'FW', number: 10, age: 27, club: 'Real Madrid', nationality: 'France', teamId: 'fra', imageUrl: '', role: 'starter', goals: 2, appearances: 2, assists: 1 },
+  { id: 'musiala', name: 'Jamal Musiala', position: 'MF', number: 14, age: 22, club: 'Bayern Munich', nationality: 'Germany', teamId: 'ger', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'ronaldo', name: 'Cristiano Ronaldo', position: 'FW', number: 7, age: 41, club: 'Al-Nassr', nationality: 'Portugal', teamId: 'por', imageUrl: '', role: 'starter', goals: 2, appearances: 2, assists: 0 },
+  { id: 'leao', name: 'Rafael Leão', position: 'FW', number: 17, age: 25, club: 'AC Milan', nationality: 'Portugal', teamId: 'por', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 1 },
+  { id: 'kane', name: 'Harry Kane', position: 'FW', number: 9, age: 32, club: 'Bayern Munich', nationality: 'England', teamId: 'eng', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'modric', name: 'Luka Modrić', position: 'MF', number: 10, age: 40, club: 'Real Madrid', nationality: 'Croatia', teamId: 'cro', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 1 },
+  { id: 'kovacic', name: 'Mateo Kovačić', position: 'MF', number: 8, age: 31, club: 'Manchester City', nationality: 'Croatia', teamId: 'cro', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'debruyne', name: 'Kevin De Bruyne', position: 'MF', number: 7, age: 34, club: 'Manchester City', nationality: 'Belgium', teamId: 'bel', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 2 },
+  { id: 'lukaku', name: 'Romelu Lukaku', position: 'FW', number: 9, age: 32, club: 'Napoli', nationality: 'Belgium', teamId: 'bel', imageUrl: '', role: 'starter', goals: 2, appearances: 2, assists: 0 },
+  { id: 'trossard', name: 'Leandro Trossard', position: 'FW', number: 11, age: 31, club: 'Arsenal', nationality: 'Belgium', teamId: 'bel', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 1 },
+  { id: 'eriksen', name: 'Christian Eriksen', position: 'MF', number: 10, age: 34, club: 'Manchester United', nationality: 'Denmark', teamId: 'den', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'xaka', name: 'Granit Xhaka', position: 'MF', number: 10, age: 33, club: 'Bayer Leverkusen', nationality: 'Switzerland', teamId: 'sui', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'son', name: 'Son Heung-min', position: 'FW', number: 7, age: 33, club: 'Tottenham', nationality: 'South Korea', teamId: 'kor', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'osimhen', name: 'Victor Osimhen', position: 'FW', number: 9, age: 27, club: 'Galatasaray', nationality: 'Nigeria', teamId: 'nga', imageUrl: '', role: 'starter', goals: 1, appearances: 2, assists: 0 },
+  { id: 'pulisic', name: 'Christian Pulišić', position: 'FW', number: 10, age: 27, club: 'AC Milan', nationality: 'United States', teamId: 'usa', imageUrl: '', role: 'starter', goals: 0, appearances: 2, assists: 0 },
+  { id: 'donnarumma', name: 'Gianluigi Donnarumma', position: 'GK', number: 1, age: 27, club: 'PSG', nationality: 'Italy', teamId: 'ita', imageUrl: '', role: 'starter', goals: 0, appearances: 2, assists: 0 },
+  { id: 'hakimi', name: 'Achraf Hakimi', position: 'DF', number: 2, age: 27, club: 'PSG', nationality: 'Morocco', teamId: 'mar', imageUrl: '', role: 'starter', goals: 0, appearances: 2, assists: 0 },
+  { id: 'davies', name: 'Alphonso Davies', position: 'DF', number: 19, age: 25, club: 'Bayern Munich', nationality: 'Canada', teamId: 'can', imageUrl: '', role: 'starter', goals: 0, appearances: 2, assists: 0 },
+  { id: 'salah', name: 'Mohamed Salah', position: 'FW', number: 10, age: 33, club: 'Liverpool', nationality: 'Egypt', teamId: 'egy', imageUrl: '', role: 'starter', goals: 0, appearances: 2, assists: 0 },
+  { id: 'jimenez', name: 'Raúl Jiménez', position: 'FW', number: 9, age: 34, club: 'Fulham', nationality: 'Mexico', teamId: 'mex', imageUrl: '', role: 'starter', goals: 0, appearances: 2, assists: 0 },
+]
+
+export const playersMap = new Map(players.map(p => [p.id, p]))

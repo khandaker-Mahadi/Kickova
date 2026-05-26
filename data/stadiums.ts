@@ -1,0 +1,22 @@
+import type { Stadium } from '@/types'
+
+export const stadiums: Stadium[] = [
+  { id: 'metlife', name: 'MetLife Stadium', city: 'East Rutherford, NJ', country: 'United States', countryCode: 'US', capacity: 82500, imageUrl: '', matches: [], opened: 2010, description: 'Home of the NFL\'s Giants and Jets, hosting the 2026 Final.', coordinates: { lat: 40.8128, lng: -74.0745 } },
+  { id: 'sofi', name: 'SoFi Stadium', city: 'Inglewood, CA', country: 'United States', countryCode: 'US', capacity: 70000, imageUrl: '', matches: [], opened: 2020, description: 'State-of-the-art venue in Los Angeles.', coordinates: { lat: 33.9533, lng: -118.3388 } },
+  { id: 'at&t', name: 'AT&T Stadium', city: 'Arlington, TX', country: 'United States', countryCode: 'US', capacity: 80000, imageUrl: '', matches: [], opened: 2009, description: 'Massive domed stadium in Dallas-Fort Worth.', coordinates: { lat: 32.7473, lng: -97.0929 } },
+  { id: 'mercedes-benz', name: 'Mercedes-Benz Stadium', city: 'Atlanta, GA', country: 'United States', countryCode: 'US', capacity: 71000, imageUrl: '', matches: [], opened: 2017, description: 'Atlanta\'s high-tech retractable roof stadium.', coordinates: { lat: 33.7557, lng: -84.4008 } },
+  { id: 'hard-rock', name: 'Hard Rock Stadium', city: 'Miami Gardens, FL', country: 'United States', countryCode: 'US', capacity: 65326, imageUrl: '', matches: [], opened: 1987, description: 'Miami\'s premier sports venue.', coordinates: { lat: 25.9580, lng: -80.2389 } },
+  { id: 'lumen', name: 'Lumen Field', city: 'Seattle, WA', country: 'United States', countryCode: 'US', capacity: 69000, imageUrl: '', matches: [], opened: 2002, description: 'Seattle\'s iconic waterfront stadium.', coordinates: { lat: 47.5952, lng: -122.3316 } },
+  { id: 'levis', name: "Levi's Stadium", city: 'Santa Clara, CA', country: 'United States', countryCode: 'US', capacity: 68500, imageUrl: '', matches: [], opened: 2014, description: 'Silicon Valley\'s home of football.', coordinates: { lat: 37.4030, lng: -121.9698 } },
+  { id: 'gillette', name: 'Gillette Stadium', city: 'Foxborough, MA', country: 'United States', countryCode: 'US', capacity: 65678, imageUrl: '', matches: [], opened: 2002, description: 'New England\'s flagship stadium.', coordinates: { lat: 42.0909, lng: -71.2643 } },
+  { id: 'nrg', name: 'NRG Stadium', city: 'Houston, TX', country: 'United States', countryCode: 'US', capacity: 72000, imageUrl: '', matches: [], opened: 2002, description: 'Houston\'s domed mega-venue.', coordinates: { lat: 29.6847, lng: -95.4108 } },
+  { id: 'arrowhead', name: 'Arrowhead Stadium', city: 'Kansas City, MO', country: 'United States', countryCode: 'US', capacity: 76416, imageUrl: '', matches: [], opened: 1972, description: 'One of the loudest stadiums in the world.', coordinates: { lat: 39.0489, lng: -94.4839 } },
+  { id: 'bmo-stadium', name: 'BMO Stadium', city: 'Los Angeles, CA', country: 'United States', countryCode: 'US', capacity: 22000, imageUrl: '', matches: [], opened: 2018, description: 'LA\'s modern soccer-specific venue.', coordinates: { lat: 33.9647, lng: -118.2847 } },
+  { id: 'bc-place', name: 'BC Place', city: 'Vancouver, BC', country: 'Canada', countryCode: 'CA', capacity: 54500, imageUrl: '', matches: [], opened: 1983, description: 'Vancouver\'s iconic domed stadium.', coordinates: { lat: 49.2767, lng: -123.1120 } },
+  { id: 'bmo-field', name: 'BMO Field', city: 'Toronto, ON', country: 'Canada', countryCode: 'CA', capacity: 30991, imageUrl: '', matches: [], opened: 2007, description: 'Toronto\'s soccer cathedral.', coordinates: { lat: 43.6334, lng: -79.4186 } },
+  { id: 'estadio-azteca', name: 'Estadio Azteca', city: 'Mexico City', country: 'Mexico', countryCode: 'MX', capacity: 87523, imageUrl: '', matches: [], opened: 1966, description: 'Legendary stadium hosting its third World Cup.', coordinates: { lat: 19.3030, lng: -99.1505 } },
+  { id: 'estadio-bbva', name: 'Estadio BBVA', city: 'Monterrey', country: 'Mexico', countryCode: 'MX', capacity: 53500, imageUrl: '', matches: [], opened: 2015, description: 'Monterrey\'s modern football fortress.', coordinates: { lat: 25.6699, lng: -100.2438 } },
+  { id: 'estadio-akron', name: 'Estadio Akron', city: 'Zapopan', country: 'Mexico', countryCode: 'MX', capacity: 49766, imageUrl: '', matches: [], opened: 2010, description: 'Guadalajara\'s premier venue.', coordinates: { lat: 20.7179, lng: -103.3945 } },
+]
+
+export const stadiumsMap = new Map(stadiums.map(s => [s.id, s]))
